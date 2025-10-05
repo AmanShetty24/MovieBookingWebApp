@@ -1,0 +1,100 @@
+/* Main container styling */
+.register-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #1c1c1c; /* Dark background for BookMyShow-like theme */
+    font-family: 'Arial', sans-serif;
+  }
+  
+  /* Form container */
+  .form-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+  }
+  
+  /* Logo and Title */
+  h2 {
+    color: #f45d48; /* BookMyShow Red color */
+    margin-bottom: 20px;
+    font-size: 32px;
+    font-weight: bold;
+  }
+  
+  /* Input fields */
+  input[type="text"],
+  input[type="email"],
+  input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s ease;
+  }
+  
+  input[type="text"]:focus,
+  input[type="email"]:focus,
+  input[type="password"]:focus {
+    border-color: #f45d48; /* Focus border with BookMyShow Red */
+  }
+  
+  /* Submit button */
+  button[type="submit"] {
+    background-color: #f45d48; /* BookMyShow Red */
+    color: white;
+    padding: 14px;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  button[type="submit"]:hover {
+    background-color: #e3412f; /* Darker red on hover */
+  }
+  
+  /* Error message */
+  p.error {
+    color: red;
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+  
+  /* Links and other text */
+  p {
+    color: #777;
+    font-size: 14px;
+  }
+  
+  p a {
+    color: #f45d48;
+    text-decoration: none;
+  }
+  
+  p a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 480px) {
+    .form-container {
+      padding: 20px;
+      width: 80%;
+    }
+  
+    h2 {
+      font-size: 28px;
+    }
+  }
+  
